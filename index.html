@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nandini Sangani — Java Full Stack Developer</title>
+<meta name="description" content="Portfolio of Nandini Sangani, Java Full Stack Developer specializing in Java, Spring Boot, MySQL and responsive web development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== TOP NAVBAR (single line) ===================== -->
+<header class="navbar">
+  <a href="#home" class="brand">Nandini<span>.</span></a>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="#home" class="nav-link active" data-target="home">Home</a>
+    <a href="#skills" class="nav-link" data-target="skills">Skills</a>
+    <a href="#projects" class="nav-link" data-target="projects">Projects</a>
+    <a href="#experience" class="nav-link" data-target="experience">Experience</a>
+    <a href="#certificates" class="nav-link" data-target="certificates">Certificates</a>
+    <a href="#education" class="nav-link" data-target="education">Education</a>
+    <a href="#contact" class="nav-link" data-target="contact">Contact</a>
+  </nav>
+
+  <div class="navbar-actions">
+    <button class="theme-toggle" id="themeToggle" aria-label="Switch to light theme" aria-pressed="false" title="Toggle light / dark theme">&#9681;</button>
+    <a href="#contact" class="btn btn-primary btn-nav">Hire Me</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile dropdown nav -->
+<nav class="mobile-nav" id="mobileNav">
+  <a href="#home" class="mobile-link" data-target="home">Home</a>
+  <a href="#skills" class="mobile-link" data-target="skills">Skills</a>
+  <a href="#projects" class="mobile-link" data-target="projects">Projects</a>
+  <a href="#experience" class="mobile-link" data-target="experience">Experience</a>
+  <a href="#certificates" class="mobile-link" data-target="certificates">Certificates</a>
+  <a href="#education" class="mobile-link" data-target="education">Education</a>
+  <a href="#contact" class="mobile-link" data-target="contact">Contact</a>
+</nav>
+
+<main>
+
+  <!-- ---------- HERO ---------- -->
+  <section class="section hero" id="home">
+    <div class="section-content hero-grid">
+
+      <div class="hero-copy">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 class="hero-name">Nandini Sangani</h1>
+        <p class="hero-role">Java Full Stack Developer</p>
+        <p class="hero-tagline">Computer Science undergraduate (AI &amp; ML) who builds clean, testable, end‑to‑end web applications — from Spring Boot services to responsive interfaces. Comfortable owning a feature from database schema to browser.</p>
+
+        <div class="hero-meta">
+          <div class="meta-chip"><span class="meta-label">Location</span><span class="meta-value">Batlapalem, India</span></div>
+          <div class="meta-chip"><span class="meta-label">Status</span><span class="meta-value">B.Tech AI&amp;ML · 2022–2026</span></div>
+          <div class="meta-chip"><span class="meta-label">CGPA</span><span class="meta-value">8.05 / 10.00</span></div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Get in touch</a>
+          <a href="#projects" class="btn btn-ghost">View projects</a>
+          <a href="mailto:sanganinandini30@gmail.com" class="btn btn-outline">Email me</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <img id="profileImg" src="" alt="Nandini Sangani" class="portrait-img">
+          <div class="portrait-fallback" id="portraitFallback">NS</div>
+        </div>
+        <div class="stack-badge stack-badge-1">Java</div>
+        <div class="stack-badge stack-badge-2">Spring Boot</div>
+        <div class="stack-badge stack-badge-3">MySQL</div>
+        <div class="stack-badge stack-badge-4">HTML/CSS/JS</div>
+      </div>
+    </div>
+
+    <!-- Signature element: layered full-stack architecture strip -->
+    <div class="section-content">
+      <div class="stack-strip" aria-label="Full stack layers">
+        <div class="stack-layer">
+          <span class="stack-layer-label">Frontend</span>
+          <span class="stack-layer-detail">HTML · CSS · JavaScript · Responsive UI</span>
+        </div>
+        <div class="stack-layer">
+          <span class="stack-layer-label">Backend</span>
+          <span class="stack-layer-detail">Java · Spring Boot · OOP · REST</span>
+        </div>
+        <div class="stack-layer">
+          <span class="stack-layer-label">Data</span>
+          <span class="stack-layer-detail">SQL · MySQL · Data Modeling</span>
+        </div>
+        <div class="stack-layer">
+          <span class="stack-layer-label">Quality</span>
+          <span class="stack-layer-detail">Unit Testing · Debugging · Agile/Scrum</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- SKILLS ---------- -->
+  <section class="section" id="skills">
+    <div class="section-content">
+      <p class="section-kicker">What I work with</p>
+      <h2 class="section-title">Technical Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3 class="skill-card-title">Languages &amp; Core</h3>
+          <ul class="skill-tags">
+            <li>Java</li>
+            <li>Object-Oriented Programming</li>
+            <li>Problem Solving</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-card-title">Frontend</h3>
+          <ul class="skill-tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Responsive Design</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-card-title">Backend &amp; Database</h3>
+          <ul class="skill-tags">
+            <li>Spring Boot</li>
+            <li>MySQL</li>
+            <li>SQL</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-card-title">Tools &amp; Platforms</h3>
+          <ul class="skill-tags">
+            <li>VS Code</li>
+            <li>Eclipse</li>
+            <li>Git &amp; GitHub</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-card-title">Process &amp; Testing</h3>
+          <ul class="skill-tags">
+            <li>SDLC</li>
+            <li>Agile Methodology</li>
+            <li>Scrum</li>
+            <li>Unit Testing</li>
+            <li>Debugging</li>
+            <li>Software Testing</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-card-title">Working Style</h3>
+          <ul class="skill-tags">
+            <li>Team Work</li>
+            <li>Adaptability</li>
+            <li>Time Management</li>
+            <li>Quick Learner</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- PROJECTS ---------- -->
+  <section class="section" id="projects">
+    <div class="section-content">
+      <p class="section-kicker">Selected work</p>
+      <h2 class="section-title">Projects</h2>
+
+      <div class="project-list">
+        <article class="project-card">
+          <div class="project-head">
+            <h3 class="project-title">AI-Powered Personalized Learning Management System</h3>
+            <span class="project-status">In progress</span>
+          </div>
+          <p class="project-desc">A Java-based learning platform built around an AI Tutor, smart attendance capture and automated quiz generation. Backend services are built with Spring Boot and MySQL, handling student performance tracking, attendance management and personalized learning support end to end.</p>
+          <ul class="project-points">
+            <li>Designed backend architecture with Spring Boot and MySQL for student, attendance and quiz data.</li>
+            <li>Built an AI Tutor module to support personalized learning paths for students.</li>
+            <li>Implemented automated quiz generation and student performance tracking.</li>
+          </ul>
+          <div class="project-tags">
+            <span>Java</span><span>Spring Boot</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-head">
+            <h3 class="project-title">Water Scarcity Management System</h3>
+            <span class="project-status">Completed</span>
+          </div>
+          <p class="project-desc">A machine learning system that predicts water scarcity across different areas by analyzing water-related datasets and surfacing shortage patterns before they become critical.</p>
+          <ul class="project-points">
+            <li>Analyzed water-related data to identify recurring shortage patterns.</li>
+            <li>Implemented predictive models for early water shortage detection.</li>
+            <li>Processed and cleaned datasets using Pandas prior to modeling.</li>
+          </ul>
+          <div class="project-tags">
+            <span>Python</span><span>Pandas</span><span>SQL</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- EXPERIENCE ---------- -->
+  <section class="section" id="experience">
+    <div class="section-content">
+      <p class="section-kicker">Where I've worked</p>
+      <h2 class="section-title">Internships</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-body">
+            <h3 class="timeline-title">Java Full Stack Development</h3>
+            <p class="timeline-org">Talent Shine</p>
+            <p class="timeline-desc">Worked across the Java stack, from backend logic to connected front-end interfaces, following full-stack development practices.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-body">
+            <h3 class="timeline-title">Web Full Stack Development</h3>
+            <p class="timeline-org">Talent Shine</p>
+            <p class="timeline-desc">Built and debugged web applications end to end, applying responsive design and core web development fundamentals.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-body">
+            <h3 class="timeline-title">Data Analytics</h3>
+            <p class="timeline-org">Talent Shine</p>
+            <p class="timeline-desc">Explored and analyzed structured datasets to draw insights, strengthening SQL and analytical problem-solving skills.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-body">
+            <h3 class="timeline-title">AI-ML Internship</h3>
+            <p class="timeline-org">EduSkills</p>
+            <p class="timeline-desc">Applied machine learning fundamentals to real datasets, building a foundation later used in the Water Scarcity Management System project.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- CERTIFICATES ---------- -->
+  <section class="section" id="certificates">
+    <div class="section-content">
+      <p class="section-kicker">Proof of work</p>
+      <h2 class="section-title">Certificates</h2>
+      <p class="section-note">Tap any certificate to view it full size.</p>
+
+      <div class="cert-grid" id="certGrid">
+        <figure class="cert-card">
+          <div class="cert-thumb" data-cert-slot="1"><span class="cert-placeholder">Add image</span></div>
+          <figcaption>
+            <h3>Data Analytics — Long-Term Internship</h3>
+            <p>Talent Shine India Pvt. Ltd. · Apr 2026</p>
+          </figcaption>
+        </figure>
+        <figure class="cert-card">
+          <div class="cert-thumb" data-cert-slot="2"><span class="cert-placeholder">Add image</span></div>
+          <figcaption>
+            <h3>Full Stack Java Development</h3>
+            <p>Talent Shine India Pvt. Ltd. · Jul 2025</p>
+          </figcaption>
+        </figure>
+        <figure class="cert-card">
+          <div class="cert-thumb" data-cert-slot="3"><span class="cert-placeholder">Add image</span></div>
+          <figcaption>
+            <h3>Google AI‑ML Internship</h3>
+            <p>EduSkills · Dec 2024</p>
+          </figcaption>
+        </figure>
+        <figure class="cert-card">
+          <div class="cert-thumb" data-cert-slot="4"><span class="cert-placeholder">Add image</span></div>
+          <figcaption>
+            <h3>Front End Development</h3>
+            <p>Talent Shine India Pvt. Ltd. · Aug 2024</p>
+          </figcaption>
+        </figure>
+        <figure class="cert-card">
+          <div class="cert-thumb" data-cert-slot="5"><span class="cert-placeholder">Add image</span></div>
+          <figcaption>
+            <h3>Web Full Stack Developer</h3>
+            <p>EduSkills · Jun 2025</p>
+          </figcaption>
+        </figure>
+        <figure class="cert-card">
+          <div class="cert-thumb" data-cert-slot="6"><span class="cert-placeholder">Add image</span></div>
+          <figcaption>
+            <h3>Web Technologies, React &amp; DevOps</h3>
+            <p>HQL EduTech · Jun–Jul 2024</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- EDUCATION ---------- -->
+  <section class="section" id="education">
+    <div class="section-content">
+      <p class="section-kicker">Academic background</p>
+      <h2 class="section-title">Education</h2>
+
+      <div class="edu-list">
+        <div class="edu-card">
+          <div class="edu-main">
+            <h3 class="edu-degree">Bachelor of Technology in AI &amp; ML</h3>
+            <p class="edu-school">BVCITS, Batlapalem</p>
+          </div>
+          <div class="edu-side">
+            <span class="edu-years">2022 – 2026</span>
+            <span class="edu-cgpa">CGPA 8.05 / 10.00</span>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-main">
+            <h3 class="edu-degree">Intermediate (MPC)</h3>
+            <p class="edu-school">Deepthi Junior College</p>
+          </div>
+          <div class="edu-side">
+            <span class="edu-years">2020 – 2022</span>
+            <span class="edu-cgpa">73%</span>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-main">
+            <h3 class="edu-degree">SSC (Class 10)</h3>
+            <p class="edu-school">St. John's School</p>
+          </div>
+          <div class="edu-side">
+            <span class="edu-years">2019 – 2020</span>
+            <span class="edu-cgpa">CGPA 9.5</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- CONTACT ---------- -->
+  <section class="section section-last" id="contact">
+    <div class="section-content">
+      <p class="section-kicker">Let's connect</p>
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="contact-intro">Currently exploring Java Full Stack Developer roles. Feel free to reach out — I usually reply within a day.</p>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:sanganinandini30@gmail.com">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">sanganinandini30@gmail.com</span>
+        </a>
+        <a class="contact-card" href="tel:+918978591249">
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">+91 89785 91249</span>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/sangani-nandinini" target="_blank" rel="noopener">
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">/in/sangani-nandinini</span>
+        </a>
+        <a class="contact-card" href="https://www.github.com/sanganinandini" target="_blank" rel="noopener">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">/sanganinandini</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Nandini Sangani. All rights reserved.</p>
+  </footer>
+</main>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate preview">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+  <img id="lightboxImg" src="" alt="Certificate preview">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
